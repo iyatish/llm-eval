@@ -1,0 +1,29 @@
+name: "Basic Geography & Math"
+provider: anthropic
+model: claude-haiku-4-5-20251001
+max_tokens: 256
+
+evals:
+  - id: geo-france
+    prompt: "What is the capital of France? Reply with just the city name."
+    expected: "Paris"
+    scorer: contains
+    tags: [geography]
+
+  - id: geo-japan
+    prompt: "What is the capital of Japan? Reply with just the city name."
+    expected: "Tokyo"
+    scorer: contains
+    tags: [geography]
+
+  - id: math-add
+    prompt: "What is 2 + 2? Reply with just the number."
+    expected: "4"
+    scorer: exact
+    tags: [math]
+
+  - id: math-prime
+    prompt: "Is 17 a prime number? Answer with just 'yes' or 'no'."
+    expected: "yes"
+    scorer: exact
+    tags: [math]

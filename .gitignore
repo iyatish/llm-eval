@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# virtual envs
+.venv/
+venv/
+env/
+
+# test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ruff
+.ruff_cache/
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
